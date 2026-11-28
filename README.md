@@ -2,6 +2,9 @@
 
 **English** | [繁體中文](README.zh-HK.md)
 
+📺 Video walkthrough:
+https://www.youtube.com/watch?v=sw3RsdF3exg
+
 Three home-network jobs on one ESP32-S3 N16R8 board, all reporting to and controlled from your
 phone over [ntfy](https://ntfy.sh):
 
